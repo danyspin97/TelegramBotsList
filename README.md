@@ -131,6 +131,7 @@ To have a complete list of telegram bots (without source) have a look at [@botli
  - [@UrbanBot](https://t.me/UrbanBot) -> [Source](https://github.com/DmitryNek/urban-dictionary-telegram-bot)
  
 ### Python
+ - [@jobxinternbot](https://t.me/jobxinternbot) -> [Source](https://github.com/shashix07/jobxintern) 
  - [@aigis_bot](https://t.me/aigis_bot) -> [Source](https://github.com/OctoNezd/OctoBot)
  - [@BPaste_bot](https://t.me/bpaste_bot) -> [Source](https://github.com/mostafaasadi/bpastebot)
  - [@SvDataScience_bot](https://t.me/svdatascience_bot) -> [Source](https://github.com/maheshthedev/DataScience_Bot)
