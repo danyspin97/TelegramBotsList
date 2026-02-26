@@ -78,6 +78,7 @@ To have a complete list of telegram bots (without source) have a look at [@botli
  - MonitorBot -> [Source](https://github.com/inigochoa/monitorbot)
  - NetiquetteBot -> [Source](https://github.com/ngVenezuela/netiquette) *Not working at the moment*
  - [@QuotLyBot](https://t.me/QuotLyBot) -> [Source](https://github.com/LyoSU/quote-bot)
+ - [@NoxBaseBot](https://t.me/NoxBaseBot) -> [Source](https://github.com/dayi1000/NoxBaseBot) - Free crypto bot for Base chain with 50+ commands: prices, whale alerts, RSI, portfolio tracking, security audits.
  - [@ReadermanBot](https://t.me/ReadermanBot) -> [Source](https://github.com/mooyoul/telegrambot-readerman)
  - [@Rextester_bot](https://t.me/Rextester_bot) -> [Source](bitbucket.org/GingerPlusPlus/rextester-bot/src)
  - [@rTars2_bot](https://t.me/rTars2_bot) -> [Source](https://github.com/Telegram-Bot-Node/Nikoro)
