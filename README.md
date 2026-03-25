@@ -65,6 +65,7 @@ To have a complete list of telegram bots (without source) have a look at [@botli
  - [@epub2mobi_bot](https://t.me/epub2mobi_bot) -> [Source](https://epub2mobi.now.sh/_src)
  - [@FromCommandLineBot](https://t.me/fromcommandlinebot) -> [Source](https://github.com/juanpabloaj/fromcommandlinebot)
  - [@fStikBot](https://t.me/fStikBot) -> [Source](https://github.com/LyoSU/fStikBot)
+ - [@gategramapp_bot](https://t.me/gategramapp_bot) -> [Source](https://github.com/san-npm/paywall-tg)
  - [@GeneralLoungeBot](https://t.me/generalloungebot) -> [Source](https://github.com/6697/secretlounge)
  - [@Google_calendar_bot](https://t.me/google_calendar_bot) -> [Source](https://github.com/demian85/google-calendar-telegram-bot)
  - [@Google_itBot](https://t.me/Google_itBot) -> [Source](https://github.com/Edgar-P-yan/google-it-telegram-bot)
