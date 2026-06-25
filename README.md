@@ -28,6 +28,7 @@ To have a complete list of telegram bots (without source) have a look at [@botli
  - emulsion -> [Source](https://github.com/codingteam/emulsion)
 
 ### Go
+ - [@CoinPingAlertBot](https://t.me/CoinPingAlertBot) -> [Source](https://github.com/SeigeC/coinping-bot)
  - [@GroupHub_Bot](https://t.me/GroupHub_Bot) -> [Source](https://github.com/livc/GroupHub_Bot)
  - [@MyPackBot](https://t.me/MyPackBot) -> [Source](https://github.com/toby3d/MyPackBot)
  - [@o3o_bot](https://t.me/o3o_bot) -> [Source](https://github.com/kamikat/o3o_bot)
