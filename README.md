@@ -192,6 +192,9 @@ To have a complete list of telegram bots (without source) have a look at [@botli
 ### Rust
  - [@TelereadsBot](https://t.me/TelereadsBot) -> [Source](https://github.com/harababurel/telereads)
 
+### TypeScript
+ - [@my_weight_goal_bot](https://t.me/my_weight_goal_bot) - Weekly weight goals, charts, reminders, and 53 achievements in nine languages -> [Apache-2.0 Source](https://github.com/IgorShadurin/weight-telegram-bot)
+
 ### Elixir
  - [@GuitarBot](https://t.me/GuitarBot) -> [Source](https://github.com/dariodf/GuitarBotex)
 
