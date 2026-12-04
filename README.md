@@ -139,6 +139,7 @@ To have a complete list of telegram bots (without source) have a look at [@botli
  - [@ComedoresUGRbot](https://t.me/ComedoresUGRbot) -> [Source](https://github.com/alejandrocq/ComedoresUGRbot)
  - FeedbackBot -> [Source](https://github.com/d-qoi/TelegramBots/tree/master/FeedbackBot)
  - [@daysandbox_bot](https://t.me/daysandbox_bot) -> [Source](https://github.com/lorien/daysandbox_bot)
+ - [@Devi11111l_bot](https://t.me/Devi11111l_bot) -> [Source](https://github.com/NOURos-cloud/render-telegram-bot)
  - [@ForwardsCoverBot](https://t.me/ForwardsCoverBot) -> [Source](https://github.com/91DarioDev/ForwardsCoverBot)
  - [@hitagibot](https://t.me/hitagibot) -> [Source](https://github.com/77616c6964/hitagibot)
  - [@hentai_diffusion_bot](https://t.me/hentai_diffusion_bot) -> [Source](https://github.com/player2I0/hentaidiffusionbot)
